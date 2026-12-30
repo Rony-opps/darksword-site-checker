@@ -2,6 +2,8 @@
 
 Checks whether a website shows signs of the DarkSword and Coruna attacks, which plant code on ordinary websites to break into iPhones that have not been updated. In December 2026 this [happened to Grazia Australia](https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716).
 
+**[Try it in your browser](https://skruzny.com/website-threat-check)**, with nothing to install.
+
 It is for website owners and the people who look after their sites. It needs Python 3.9 or later and nothing else.
 
 > **A clean result does not prove that a site is safe.** This tool finds known attacks and some common tricks. Attackers change addresses, and can show the code only to some visitors.
@@ -9,7 +11,7 @@ It is for website owners and the people who look after their sites. It needs Pyt
 ## Quick start
 
 ```sh
-git clone <address of this repository>
+git clone https://github.com/Rony-opps/darksword-site-checker.git
 cd darksword-site-checker
 python3 -m darksword_site_checker update
 python3 -m darksword_site_checker scan example.com.au
@@ -76,6 +78,24 @@ urlscan.io limits searches without an account. For more, put a key from a free a
 If the site is not yours, tell the owner privately before you post about it. In Australia you can [report to the ACSC](https://www.cyber.gov.au/about-us/about-asd-acsc/contact-us).
 
 Get the owner's permission before you scan a site in depth.
+
+## Put it on a website
+
+`darksword_site_checker/web.py` is a small web service with a page where a visitor types an address and gets the result. It needs nothing beyond Python, on Linux or macOS.
+
+```sh
+python3 -m darksword_site_checker.web      # then open http://localhost:8080
+sh deploy.sh YOUR-PROJECT-ID               # or put it on Google Cloud Run
+```
+
+It is built to be open to strangers:
+
+- It connects only to public internet addresses. The address it checked is the one it connects to, so a changing DNS answer or a redirect cannot lead it inside your network.
+- Each scan runs in its own process, which is stopped if it uses too much time or memory.
+- It allows 5 scans an hour per visitor, 100 a day in total and 3 at once. A repeat check within 10 minutes gets the saved answer. The counts are in memory, so run one instance. They reset if it restarts.
+- It does not log which sites people check. Your hosting service may log visitors' IP addresses.
+- For a bot check, set `TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET` from a free Cloudflare Turnstile account.
+- `CONTACT_URL` sets where the "Book a free call" button goes. Set your own, because it goes to the author's booking page by default.
 
 ## Credits
 
