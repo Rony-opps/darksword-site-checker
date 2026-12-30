@@ -1,0 +1,26 @@
+value,type,evidence,source_url
+googlefonts.cc,domain,Fake Google Fonts domain used on Grazia Australia,https://news.sulat.com/2026/12/28/grazia-iphone-exploit/
+lubodomdlya.com,domain,Loader host used on Vijay Sales and RaceTopPrint,https://ransomnews.com/iphone-exploit-kit-vijay-sales-racetopprint-2026/
+snapshare.chat,domain,DarkSword delivery (UNC6748),https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
+sahibndn.io,domain,DarkSword delivery (PARS Defense),https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
+e5.malaymoil.com,domain,DarkSword delivery (PARS Defense),https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
+static.cdncounter.net,domain,DarkSword delivery (UNC6353),https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
+sqwas.shapelie.com,domain,GHOSTBLADE data theft server,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
+flux-telemetry.com,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+clouds-stacks.com,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+starx-net.com,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+adsprism-stat.com,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+ads-it-assets.com,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+adv-static.com,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+wpvortex-mod.com,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+assets-int.com,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+america250.holiday,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+theowo.club,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+uismart-asset.com,domain,Attacker domain in the hijacked analytics script campaign,https://blog.report-uri.com/one-hijacked-analytics-script-and-russian-iphone-exploits-on-thousands-of-websites/
+qd.typescripthub.com,domain,Exploit kit host,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+usdtsacas.my,domain,Exploit kit host,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+trxusdtvip.com,domain,Exploit kit host,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+8bbcd34942c54df723501857650eb9e73254370fce5512be05c08df09cc56750,sha256,m.js loader,https://ransomnews.com/iphone-exploit-kit-vijay-sales-racetopprint-2026/
+fd5e234e8a5dc7645fdf1ccd4674a7f44b4c52bf44febdfac4a086d875998e0e,sha256,tt.js injector,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+814a963c0da480e2449d9b6664480156e1cd6d731014117401bf635badec3a0f,sha256,Optimizely wave track.js,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40,sha256,Optimizely wave track.js,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites

@@ -1,0 +1,280 @@
+sha256,role,detection,artifact,evidence,source_url
+c12b158402f56261671eb178e543edda690b204f4814e6bd87521968e4a62547,malicious_file,yes,group.html,NMGO · archived response,
+f00a7eb4dad40159eb6a74a243977b1585298d34a7ac0e32a0eef288c40c996c,malicious_file,yes,rce_loader.js,NMGO · archived response,
+7714a47a0ca5c73ee5ce6781d07efbf24948eae1c1688da8c50a85eabf60de47,malicious_file,yes,Ask Haris 1,published digest · 91 scans as of 28 December,
+bc5ead8aeeeb8d0e4a96a0335a13361688e74470d17869f351d04f79ced0b5ba,malicious_file,yes,Ask Haris 2,published digest · 86 scans as of 28 December,
+1a7993af12912752b0179ebc62b6e5450779087e5fab2ca9cf58d7643391aa35,malicious_file,yes,Ask Haris 3,published digest · 81 scans as of 28 December,
+7a051bac20e5f32ba55f5b047fee3b9175261e284e0aa31cba44b723ea99328b,malicious_file,yes,Ask Haris 4,published digest · 95 scans as of 28 December,
+f050a23bdc71f4f4a5373fc5c79413b61815ef5b36825237b51434fa91bc6683,malicious_file,yes,Ask Haris 5,published digest · 1 scans as of 28 December,
+ba5cb9c2cbadee4c74385a507f7cc2d44a8942b0b35d823507c3ceb3c5a77e74,malicious_file,yes,Ask Haris 6,published digest · 0 scans as of 28 December,
+7093ad180eeb7d39876aa7c37d755af392445def3e628399792174eac2953e6c,malicious_file,yes,Ask Haris 7,published digest · 5 scans as of 28 December,
+247e0f3b85c4af7cfd578c8f5061fb028b68bf276fcb296a673399394c51c670,malicious_file,yes,Ask Haris 8,published digest · 0 scans as of 28 December,
+f7f1aa73025c8f9a9dfce068e6405f9144112c42f387faf1bf71f4d87e27cab1,malicious_file,yes,Ask Haris 9,published digest · 1 scans as of 28 December,
+e113e8da4dd4faea1acdbd8a020e3f72599fad63a86b2a7a9078c7e7fec8130c,malicious_file,yes,Ask Haris 10,published digest · 0 scans as of 28 December,
+62885988fce2cb9798b5a212edf66a225ada4784b7060de9177c493329ba31d7,malicious_file,yes,Ask Haris 11,published digest · 0 scans as of 28 December,
+7ee70f2a77a8045e164e9613a4b236f33e87bc15ae8eed462964e64fb185d81e,malicious_file,yes,Ask Haris 12,published digest · 52 scans as of 28 December,
+63c7ee2b130a731a9c2422593c66c015b90fbeedf4cb83f041fd7bdddc627a64,malicious_file,yes,Ask Haris 13,published digest · 0 scans as of 28 December,
+3fba7c16b298b94fd2ca8b95900b819bdc4c847bf5c99655ff4b68d34b24368f,malicious_file,yes,Ask Haris 14,published digest · 0 scans as of 28 December,
+6cdc68038683ad69fbb2f982a824cc9f11ac1b7ab04dd7fc58c365c7fbd259d2,malicious_file,yes,Ask Haris 15,published digest · 0 scans as of 28 December,
+1d7d8e78a89d3e17397f3a8ccb01256791bc774623489182a3818d84781312cb,malicious_file,yes,Ask Haris 16,published digest · 0 scans as of 28 December,
+76f3b9039f7bd03b96464f954713908938aad2e9f7a2702954a8278530bb22e8,malicious_file,yes,Ask Haris 17,published digest · 0 scans as of 28 December,
+1ec80346071b56ae17e9698ee2f393339ca10497c72f25cced8ba609a5c18e50,malicious_file,yes,18.4/rce_worker_18.4.js,v4 repository file,
+1b7f3f64bc2dfb8676d202346738d76fea444082f69397945397a4f8bf548c85,malicious_file,yes,18.5/rce_module_18.5.js,v4 repository file,
+614dc3cce2b5315586b9ffafd867feaa77a17a56526a02b881b07aa057ce18e8,malicious_file,yes,18.5/rce_worker_18.5.js,v4 repository file,
+7169dc09a0d6d908bc04fb6281075fece53a99faa8d0e27616d1a3ab0c68171e,malicious_file,yes,18.6/rce_worker_18.6.js,v4 repository file,
+545d984308dec8fe41c29e680cb40277e6af8ef4ff43419ce7fab16c02ff8f86,malicious_file,yes,18.7/rce_module_18.7.js,v4 repository file,
+0579b05d598a9d4791a4e01e1c1871b1d1b8d2492fc6f18e71dc6937bf11b997,malicious_file,yes,18.7/rce_worker_18.7.js,v4 repository file,
+533dd9515b0585c58c2730fd9e9eb38ce1736d3b778d11ab69db06f9312182ad,malicious_file,yes,18.7/rce_worker_18.7_pe.js,v4 repository file,
+5af25f05084eea5d008cbd393b968c90df26c7d11c8cdc7c163da22bf93abd7d,malicious_file,yes,26.x/rce_worker_26.x.js,v4 repository file,
+f97aa214f10ede8c93acaae0bd975d945fda3fdb8a98af2977ca168467bdf214,malicious_file,yes,"26.x/sbx1_main.js, sbx1_main.js",v4 repository file,
+39e80cef2aadc39702942707a8bf8eec25497a6056016ac7ff6bf9cce5eea35a,malicious_file,yes,_go_index-silk.html,v4 repository file,
+87875af7903cd41cde1b6ea33be66e6b6a7e0d238aff163347f6d1485c081a5d,malicious_file,yes,_go_index.html,v4 repository file,
+627155a87c0a62d56741063fb130c0414409556b45a2db7228c3be025f62d96e,malicious_file,yes,_lp_C10_b.html,v4 repository file,
+03977ceffb51fce2718a5852cb41e89299564491f06ee13f5b98a1cfd521937b,malicious_file,yes,darksward/34ef644ff217a50beadde64dc8e23a7dx.js,v4 repository file,
+c0996024a13840121299905a26bd03f8f91e4f89ae8a2289eccf9f5fedbfdaed,malicious_file,yes,darksward/index.html,v4 repository file,
+0d8b240a4948b5068341806b28bc730cbbd8efb0a192e310b7bf71fbc002f1c8,malicious_file,yes,darksward/rce_loader.js,v4 repository file,
+3ba033fcf4821feed4e9752a6c3c74e9aaf9f85a53c58460206862e28a7302a4,malicious_file,yes,darksward/routers.js,v4 repository file,
+fdc14d4ea0e03120f1a5a4aca4dba9e015244927c6f4caecdff8189c957e6004,malicious_file,yes,index-187.html,v4 repository file,
+c38ba0185a2c5cf4c44567b747e9466fb42e98ca66f502e8faa8aebd77d32ebe,malicious_file,yes,injected_script.js,v4 repository file,
+42c02920ffcd191378e095e5f77cf7ed39e60e8b14f4973f976b6c87b6fce602,malicious_file,yes,lp-router.js,v4 repository file,
+5ec98049f4fe34df46fdba196490739ce37b47e3411fbe874afa30a9166228cd,malicious_file,yes,pe_main.js,v4 repository file,
+c55f5de4025a5ed6fc4cad008c95de5e7309430211a547e665124b194c363901,malicious_file,yes,pe_main_26.js,v4 repository file,
+4113d060f127965819ec7ce1e3af5bb86b2e7f98c235dbf469ba46b7ee04282e,malicious_file,yes,pe_worker.js,v4 repository file,
+a6e6edb570a9c211ac3ae668ed5758715bbd6eed38adccba7bc7681275638709,malicious_file,yes,post_exploit.js,v4 repository file,
+8b5b19974544a95e428ede214e8c72a372076cc197b0ff007450e8bff05caf28,malicious_file,yes,rce_loader.js,v4 repository file,
+f9b3ea20bdd1a8650d31b6053c87a1d684ff86a64212662f1850f9e67fb5521b,malicious_file,yes,rce_module.js,v4 repository file,
+1ad3abbbe73890df48e79e44236a0d05fd2ecb3fe7648774f6345c1af51c378c,malicious_file,yes,rce_worker_26.5_fixed.js,v4 repository file,
+2f1fb8f1c0c7fa335c801dc632296c2f0f7011fcef1e9ba0f1ca74ea2c051684,malicious_file,yes,rce_worker_26.6.js,v4 repository file,
+da0c5c536b859766e7dc765328ea9def431b916e2e5bb1bb3c9d5e578f074a6f,malicious_file,yes,sbx0_26.js,v4 repository file,
+49a279c21493e24fcd5c6ce6d898e194a7252da5851e8ff7b7715b97137861fe,malicious_file,yes,sbx0_main_18.4.js,v4 repository file,
+5347253a4dc6db0a260b987d4bbcd3b5bf88c3be08d001cdd5fd39bf221f78f7,malicious_file,yes,sbx0_main_26.js,v4 repository file,
+02b02a2058e75bf5e0e00aa17441675686e05ddaafb745207aa76db8c2733685,malicious_file,yes,sbx1_26.js,v4 repository file,
+ace89027048ce3e580b7eeeb8b0d87f646c5296aabe40c9364fea08f84310298,malicious_file,yes,sbx1_main_26.js,v4 repository file,
+2c24bf4cefdd19b5994cc855707b16b0c9d29f2e171c5ee85319726172274fee,malicious_file,yes,stage1_bug303879_26.5.js,v4 repository file,
+1dc001bdca8633e926539b676b0ab24bf6c47b8c18c5c4358363c0f831240c0d,rendered_dom,no,exploit-channel DOM,original-coruna,
+993cbd5d8a03a3858ba95efbb5f55a799427a8d3aa34d957ca410cdab100d6df,rendered_dom,no,admin-login DOM,original-coruna,
+a6f197521691b622fe07be85dada599f591f4298ef5730430be7542c39de5314,rendered_dom,no,WhatsApp-panel DOM,original-coruna,
+76e21bdd3d675b028b7efb2ba10c2669c9a136488b5d9b5479d2872a11b6ebe9,malicious_file,yes,group HTML,coruna-m7,
+95cc25380b5c76f0f04d65db1581b673c806bb6f73c710530e09b3d21b15437d,malicious_file,yes,platform module,coruna-m7,
+ef4e2c37c59b38ec2857de543824f38e3aa4fe75aa2aea482cfd26ddf2e5eb8d,malicious_file,yes,utility module,coruna-shared,
+7f3bb67656245b1241650a1f821864261774ce050dfde2fd02bf7e4143acb194,malicious_file,yes,group HTML,coruna-mfkp,
+08f838da7de8010463b08600a7b8b57dc9355a5792e75aa8554a39ed3c7be464,malicious_file,yes,platform module,coruna-mfkp,
+1ff1336762e7f5af2c1af2f5eb7ef4fa604475bef0639f9bcb28d300df51bb6f,malicious_file,yes,chain loader,coruna-mfkp,
+a9bc0317abddf2c035ea5eb859f7c00c97ee471bd0ec783ed9cc43b46b9764b4,malicious_file,yes,native-bridge loader,coruna-mfkp,
+8ab3dce091fac325af63c1aac971de50a1730127f0df04226336271aa599c5d3,malicious_file,yes,address-book payload,coruna-mfkp,
+697bc4b341cd12f51835912fc6f5718a7ce2b13f5f7a67d77a48645c166c0793,malicious_file,yes,keychain payload,coruna-mfkp,
+0b7fc53be9176a9c286ea09d2a30f392174bd8de60dd704e79960dc0b11ec6d1,malicious_file,yes,photo payload,coruna-mfkp,
+01ebc7a7d1d69eafd259ecdf706c851ecb0aab6d372732bede3c9def0e536d81,malicious_file,yes,SMS and call-history payload,coruna-mfkp,
+889751a715d78e8e90e991898fa0d7d6a9fda5c04cede0853a83bc371a3b1b83,malicious_file,yes,TCC-bypass payload,coruna-mfkp,
+e6f059137f7cd61e3f096e0f54b961f6cd2e7e952d1680d602b68586938da9eb,malicious_file,yes,wallet-discovery payload,coruna-mfkp,
+5a38d1000736ed493fc8803e9cf7c21e94e183f96b443a3c3c355fcbb9834aed,malicious_file,yes,platform module,coruna-jhg,
+a7b2fe44fd6b4ad243750658d07488b970112601554827f23e81c5cce47ac328,malicious_file,yes,utility module,coruna-jhg,
+36b8cd14671c4a0636519af768cbc1f126df20b52af2adbf8acfe260f09ee423,malicious_file,yes,platform module,coruna-shared-modules,
+78ae8cf69706ddd5db70b18307014823b98df985ad6f0b2f6f85504cb1e6c78f,malicious_file,yes,utility module,coruna-shared-modules,
+e4ddf0c0cad83190115b0b0821a812ca62da88cca71c7b1256eab37b79411807,malicious_file,yes,rce_loader.js,adjacent-rce-18.4,
+a1f892acd20ff8beabb4588ce5fedca782849588ffd669fcc6738b630ca043a7,malicious_file,yes,updated rce_loader.js,adjacent-rce-18.4,
+84aed9a1190c7d4e76455ba2b2768e13e9b3b94fd02730ff5812a76fe435b162,malicious_file,yes,rce_worker_18.4.js,adjacent-rce-18.4,
+65636612ba582f8b1cc02f4ca20f0d4305a141f54bc110f5ab68e8341b6867da,malicious_file,yes,rce_module.js,adjacent-rce-18.4,
+c94cf1c5e54fbb61632ab39a993d2f42fcac0ece1bcf7013fe595926bbdc1c51,malicious_file,yes,exploit frame HTML,adjacent-rce-18.4,
+40764d5f2aaf88b3b4be4296a040c69d03af69d973c08a9be032f5fa0d9bfd43,malicious_file,yes,current delivery index HTML,adjacent-rce-18.4,
+3dcaafd07db7da9a07ab360add1d2b18c2a43bddfbd9cedb43943e46e9c14818,malicious_file,yes,sbx0_main_18.4_full.js,adjacent-rce-18.4,
+c9cacfdcdfdf3665d1dbccaed2d31afefe5cdef20b203555fe0f9059682bb338,malicious_file,yes,sbx1_main_18.4.js,adjacent-rce-18.4,
+28550024ca3c84ed35b2a5235e059bcf9782be5b691864d765081d9875cc1847,malicious_file,yes,embedded mediaplaybackd JS bootstrap,adjacent-rce-18.4,
+71fdc609901c61eda5df5e97a7c4d5bfc39199ee64a28e0ed9da6d2f7028af7a,malicious_file,yes,pe_main_18.4.js,adjacent-rce-18.4,
+2e671c8fc0d84e3c3fc4627fab12d1a7a8cb1377a3ad8048d9ba2629535b197e,malicious_file,yes,embedded file_downloader.js,adjacent-rce-18.4,
+c60cf9dda67f8aefadf86f04f43d12a3422b95a7829192681b5f8d805a6a8692,malicious_file,yes,embedded keychain_copier.js,adjacent-rce-18.4,
+b92ef2aa0a3253b09373ff0b2ce046e8c42ad8ea6688c435def07735189cfaa0,malicious_file,yes,embedded wifi_password_dump.js,adjacent-rce-18.4,
+7d02351b41675b1be0e6c1468349e4b04a7ed68613076abd61ffb5f505aea54f,malicious_file,yes,embedded wifi_password_securityd.js,adjacent-rce-18.4,
+13b76ab868c5b997bf0b1c19198cb1fe9b90886bddf113a588b8b11c7fb89a4c,malicious_file,yes,embedded icloud_dumper.js,adjacent-rce-18.4,
+e1865e2af4f98efc5b0f428fa5df05c86a972b48d5d9d02d396c648c92d77a8f,rendered_dom,no,shared pairing-tool DOM,whatsapp-pairing-a,
+814a963c0da480e2449d9b6664480156e1cd6d731014117401bf635badec3a0f,malicious_file,yes,"track.js, 17:13 UTC build",Optimizely · Report URI and iVerify,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40,malicious_file,yes,"track.js, 17:57 UTC build",Optimizely · Report URI and iVerify,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+bb49445b85e4b240779d178d33f34752ab1ae43675979e95e6afab09bfa117b6,malicious_file,yes,js-sdk-pro.min.js,51LA,
+cb04628593c5fb67a56def1b0c124e29352830640e4778b5def7e61b8e050ddd,malicious_file,yes,embed.js,Stands,
+42e677fa2ef948d7864ee8231baf70dcd3dbec3ebf60de444abfae79171aade7,malicious_file,yes,embed.js,SCA Bogotá · URLScan response,
+e884391b52d13c208551b96033db0d48ac422a638557cd391b906cfe27cd8762,malicious_file,yes,routers.js,SCA Bogotá and Stands servers · URLScan,https://urlscan.io/result/01a2c2b1-d32d-714d-955f-6f65a5fea370/
+a47631e0981f16f24f7b711eec788c4a9f2440f5c40592700dc377ecd1ed5305,malicious_file,yes,pd-router.js,Villa Manodori and Arrosticini,
+12858dca7bf7f506eedcd263af8876f0cf26417b198a775c9e151550dd61ebc0,malicious_file,yes,pd-business.js,Villa Manodori and Arrosticini,
+2f782ab598deec173d5891bbda1577f36650ccb113f1a6b84174a9a3199f1c8c,malicious_file,yes,third JavaScript file,Villa Manodori and Arrosticini,
+447f609542256ebcef7da888bb59ed24f8a167eac0c88293306bee743b629967,malicious_file,yes,loader,Bestuzhev,
+de425e82d5332b2d360959c70553d49e79f8df40e75a66f9fcf4200f7285ca6f,malicious_file,yes,injector,Bestuzhev,
+6a1bf30b26810584513e84d99500a450962bad25a6624798369549222cc0a0eb,malicious_file,yes,m.js,ypnfeo and related hosts · URLScan response,
+1fdcf57a1f2b86e6b43682f5d21ce20b50b4026fbde76765de8056ef357f2a8f,malicious_file,yes,m.js,ypnfeo and related hosts · URLScan response,
+b9d8fda6850e9fe1862c5a63f7437fd5bf5e2d66da501b309acda2c8db24aea3,malicious_file,yes,a8c3f01e6b47d295.js,ypnfeo · URLScan response,
+b7222f779e753ff8e624b6ab4fca43fba3a113f3ceb55ef89537ec669186c91b,malicious_file,yes,49554fde7424c31c.js,aezxat · URLScan response,
+899e37ed2635e4871cabf59a48124ad1c1c21f30da661854759443fdd97272d0,malicious_file,yes,b8def7dab9dd9ad8.js,aezxat · URLScan response,
+cf269d1f1c0e9dab67bab6cc1ac7384c5131f6436ded2674851fdfe7f1d2f12f,malicious_file,yes,group.html,aezxat · URLScan response,
+890aabae2d0b670c085d70648c91c1ae357521e54e5c8a45a8e5e6c944ba971f,malicious_file,yes,pv.js,googlefonts · URLScan response,
+85407d4e63eb2f52c77cd0700ed130869cce8c46b6463f0fc1cc6b352ef2da2d,malicious_file,yes,dashboard.html,googlefonts · URLScan response,
+7d93091c97c5799bc47b3bc534c4b39a512b9e30ab942d1a3bca3c3b2469d689,malicious_file,yes,045e08491b0997607409325d7c45afcbb0376163.html,googlefonts · URLScan response,
+b4290d69fbb099f72f0b7ebc5fdb1211db0810f79372b871229746027d23f52c,malicious_file,yes,group.html,analystic · URLScan response,
+2e443833dd58278d094acda2067a43cae1e88cbdf3902d7515776ab42f41b7e8,malicious_file,yes,b8def7dab9dd9ad8.js,analystic · URLScan response,
+df86db89f7f965fc117d4c14b722d3d02f1d1de5c6ec216bb59fcf2736374caa,malicious_file,yes,8150b44e89f06890.js,analystic · URLScan response,
+3196034ef1196c9151395859019674e14e3c06e3fdbf230c7e0d0c5f6211824a,malicious_file,yes,a13e3e4525e28ff8.js,analystic · URLScan response,
+fa78c205894dc08383fd6a44f475f76f2a37f1f7e43044a2594ca30bb595de61,malicious_file,yes,BQW1eqi3.js,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+ed6840361a206ac9d21a3d4efda9a54e5dae4c5fdcfc473fb3c78e6d1683228c,malicious_file,yes,group.html,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+1ad16d5d6f82fa9c7ddf08a7735334842cb57600ec68da6ba14178ad3b815ad1,malicious_file,yes,platform_module.js,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+d76de30dcd6101b62447106e0410bb37b80628008f12aff01af33e51c7f4f495,malicious_file,yes,utility_module.js,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+7e1ad70145114187737df41a5e88c8b423b63c4ffda51d51058fb60a725f897e,malicious_file,yes,post_exploit.js,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+0fc7ef61c129559540f718167cd683823f9d6a0539387204a3c65ebbf233d600,malicious_file,yes,manifest.json,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+c391bce7b09a0ea263e4b2c1d1bde0327c180723fa3299b006485429564c61ee,malicious_file,yes,bootstrap.dylib,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+6beb19897f32706af51ed6e7cc18919a1e07ff464ec4a2a6dc7c8f884d0bd8ff,malicious_file,yes,Stage1_15.2_15.5_jacurutu.js,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+50c1a47afd09a5fa03dd3e5493b856efe79b4977f338701161c218facf54730b,malicious_file,yes,Stage1_16.2_16.5.1_terrorbird.js,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+ff5759c52f7278809050ef71ed97fdd473eeab14bfc27707024e2833261b7d8d,malicious_file,yes,Stage2_17.0_17.2.1_seedbell.js,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+3d7517fe019f7e66f12ad787712162f135753e5df215a03d0580012b99572072,malicious_file,yes,DTn-DASK.js,D3Lab,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/
+149ef0a1aa4a6cc4a8c54f95acd672e7e240956529b6225f7fb0f0dd2f3c93a3,malicious_file,yes,7e86d2ececfda144.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+fa8f69b609598d662dfee96e3985a7e67801ec8d42ad2aa28bf7deb7c12f4ec9,malicious_file,yes,8eaac7f2840810b0.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+2e4a0973f6c93df0099ee3b4d9d150c5e5e89358a30809b2e98a3086e31a2204,malicious_file,yes,angle_webgl_CVE-2025-14174.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+3092b848b796295116153b76dfadea0bb24622c73ffba186d7909a7e0ff957e0,malicious_file,yes,attack_chain_orchestrator.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+e134e7f79d9e430dfb4956587c84575b3d10ba6c20fb939a773b51733c452760,malicious_file,yes,bcm4387_bt_pivot.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+fbe2ade59a0bbd74e1d52fb53cd7a6c67fb4f4bdac27e2544681eb8d8e7c5895,malicious_file,yes,bcmwlan_priv_escalation.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+ee4409678a562ab35c87f21ffbcd60f611d36bd8bac7d6b72173a9304906765d,malicious_file,yes,coreaudio_trigger_CVE-2025-31200.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+6e5492a713145e3a3dafeaa04ec4efc0af71664f7c38e1ea7537d136583ff11c,malicious_file,yes,ios26_bigint.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+a138bda0687a43ad8196f2fb906692c123c6eeed39209243e40a96b2a50197a1,malicious_file,yes,ios26_chain_manifest.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+39cd14cc22bb28e5a534cdf1cbd39ecc9e42c69179c4578991b5445c648d6bd5,malicious_file,yes,ios26_exploit_common.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+912ff4276ad232efa278a511c22d7d82b48f4761151caadc61738d09b9844fe3,malicious_file,yes,ios26_modern_sbx.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+b0f4643fd2ed8af28d829773fde06aca371c2b2b6b408d3a2373af29c8f67bfc,malicious_file,yes,ios26_overlap.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+25df48615b7fbde0340953141190f48fbe1dfc016bc2fe70cb99486657bb567e,malicious_file,yes,ios26_primitives.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+13f5469c23391ba1087051a6073654f303b57da92ca9a3ff8fab300ddb76970b,malicious_file,yes,ios26_runtime_probe.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+94ac528a61b18cf694049c7024026c028d89aea139f77e4d47d21ce50409205a,malicious_file,yes,ios26_scribble.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+b8a5fbf22d70e17f8bfd3dff50b3858962f83851656cfe7ee2c19505e5dd9e87,malicious_file,yes,ios26_version_router.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+fd9fa4ddb89e827e92d1bdcaf667165c6b030f42dc08764bbf5032af4d34b51d,malicious_file,yes,ios26_webcore.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+9c7d3af51b16bbf0f1a4076e34c6c30b3be97094e8a348a0835ff15dd3106c83,malicious_file,yes,ios_26_6.json,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+0470020bf85839b50c6dcab4c02a0fcf5df3d41bd8f55c07e519291d7a7cea32,malicious_file,yes,kernel_priv_CVE-2025-43520.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+8efde935cc39af0717c1b31dd24f00a0bdd4a67611456be818a97406126e498c,malicious_file,yes,loader.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+9adf602aab7137fcea58020dfaef13297a6b9e141a9467724fb2acf43a09d63e,malicious_file,yes,rce_module_15.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+426ad2d72c17000cfbc2618defa903caa15e66b3552ad9266aa14eaa1e699f37,malicious_file,yes,rce_module_26.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+ea5a65a285afd7e9c04f5b3da6f662fb1252d4a120bbaed1d126116ca61742bc,malicious_file,yes,rce_worker.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+70d9e85e9dbb621d6ca8d7ae377bb563d7bfeb7eca7bf725a3f73f0b6d73e564,malicious_file,yes,rce_worker_15.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+f2798a29540c85e73f5c6e98cfd25438c54601eba1ff23a2271cfe9ea9087e02,malicious_file,yes,rce_worker_18.6.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+3f0eded20410e74c64ad99480f85287c15941ecae88e9f1a3ad0fbae9a61d9d2,malicious_file,yes,rce_worker_26.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+57b215308d5da9e09d8b567727e40f1fc9e5741f885114a0d545311399f2b804,malicious_file,yes,webkit_sbx_CVE-2025-24201.js,0x6rss archive · URLScan response,https://github.com/0x6rss/ios-threats-in-the-wild
+825d7889287b74d44ae7c0c2b600636a5e4ebc16fbe8738be6497e9a9c1a6e40,malicious_file,yes,taiji.html,iVerify,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+0ce1d1c47e1a23b97701279fe48f88646e67eacab7f5e64d4a2d9cbba4b0d510,malicious_file,yes,beacon-shim.js,iVerify,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+fd5e234e8a5dc7645fdf1ccd4674a7f44b4c52bf44febdfac4a086d875998e0e,malicious_file,yes,tt.js,iVerify,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+ef541e1138680c1fa252b894c831c29138aea45bec326a0d4addb64195bbc442,malicious_file,yes,DarkSword PE module,iVerify,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+d1b3167b1ca812b2a0f38284f885e6d18e061706d011c33982a1abaa6dbfa0b2,malicious_file,yes,DarkSword PE module,iVerify,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+4afd22f547c578bc47777b2b788e291b3323e459425e8ca043f43f4f023fdc74,malicious_file,yes,rce_loader.js,iVerify,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+009cbe2268a483def86fb048604bdf24db4bf0aa00d0218cc90f23c33f3c0789,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+00f6efaf19c3f5707a1bf85bc0cd92fe690cb02d1dbc4e56174ff73733fca8cf,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+01b6e08c88d2b80fedab71a58f86e7b4daf00b30c9da944882a322ae204415b6,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+0f58f3112dad0478b04bc31adca83ef1938faec119ce6a1dd3322da53f2e5901,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+10008bf213f8a27ed66b6a1992972ce836aa2dcf5eec8121f229bf787cf4391d,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+18281970883c706e6896267d536537a282b92d0da88b120bc5a3a108efe7e9a4,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+1ca8b530ff10cf01005567b1011a6e0353728a1b5f7046e38ebb4757dcbc8899,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+1de2824f51b6e01cff46f873f3580f3a1c2889f3e9aa9715bc29009420040b5e,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+28bbba0dbd521ae76a4245ee61df9ea03f4f3c9d7715bcdd58832eaf77ce1189,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+32dc897e0a198fd829a8546afdbc898e3b0b3fa7d3a965983b2c05dfd9834333,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+3314988a80bb266ae1a9420233f62b821e1bf33be7be99a61c99efe68c19d6c6,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+3320eb9685fda7bf46e7d69ecf97bee054aa4d5e138ac2b59168d6c94507281a,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+3494f4414b977c75aa26cf827bab76f99ca598eb62d64acc3fef9234e0f25587,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+37a54fe675ea767c9770648a0005f32f2243b95cb0d4254950d0f0adf30baa5b,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+474ff931937b86a860f56498d4b8cb1bc21fc61b1a86a7868ebbce85931581fc,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+48a9e4f6348bb039b357e0ff38df3d27aabaad93f130920517013cf79650156d,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+4d8c2c64acadecd950ef312b7265dd9fdc900df589a9145ecd80616de869365f,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+518ae020a3727f1679511388e5363a50afa397ad61ee4f78ec5368c24b4143a9,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+51aa693c66f21540b53783594eea48d5fcb8e611c5d433e40a658fbf9d4952d1,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+536f9bd18c5f526cb82267416183a63c98230f42b2d8239e33bd814706649788,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+5408ddfa5e32aef4ea4724aef5430d67a813876979adb6e00d539fe8ea708124,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+5d0cf6c56c6da6cb694b3d60a05d877d9f5d3b60c64ca840b6268e3b44752f21,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+64f13d946ac0b00db3c62d60c34b058f9fed96e8c2f96168f140c1924664cfed,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+6bd1148bd1446656cbf44218f28379a7c62a5374cf2c3a5729fead87e1c02811,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+6d1db2c81d3e6d88f5b5237c18c9b96cf3da52ad165a9cfd5cc8cff85dc05950,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+6dcbbad67d03b9ba6a5b621e9b60d818fe223b98f8aebb1561df269168c68c43,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+6dd495924a9d82e8774fcd1d8fc58ec04d50ec85d06a280b60bd39039b630c75,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+6fd4434a981161c4b10ec04506a62bc11cbe821bb03ec1f591e97f1735dce0d2,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+7316548f1272afde8ee7d37ceb9c25d0514ec972a57fedc7a586eeaa7cb4b0ae,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+7829af01ce0fc08525db12cdefacdd136313668d3848804203235547f2546324,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+7c5f78122f8c49545f59cedb306f6d1cb3a0b415663c3025338b950f4035fede,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+7d05861e286afea2eb0a32fa2da0ebce730eb0f3438e729e535f7e7cf83e3b65,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+7d19f927502c7aaf9db479a316d8ae60a3f794709082d12cbdfc7632c33661c4,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+7d6f8c0a215d3523eb9a6e1f380f2e6b840eff2f0c7dd6006ab869a13510016c,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+817ea0b811916cd438e3ebe9556242e8658a5e89c050d2b3d12e48e6e55c368a,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+8c670d406e375d1de996f8857ed97560e9925b1799b31605a975ebee1ca02dfc,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+8c72dacc6072125a688be4c021a30376460da58537290bb4c90f0bb774cedc91,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+93c63b80dfd8668ffd090430b398d0d18449bc035c7de39badd28263a6a021e3,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+96ce4b8fba68531cba8c0b8137cf75e89b63abde9d0a97124c7bcb64ae7ae6fb,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+9c154f8ebd299819a936213ca1d18c563238dcdbb995172826a5cd32c863a6f7,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+a8b2a95afb483795d247e5cc6eb2231660307cbc1195661bf3e8eaa611bee8e5,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+ad719446dfc7b4caaa51444dfdd29a5904cd5a753b47983a980f6195efba4228,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+addc873c8582e7550f17f13f324fd7878cf9f358be2310bcc2e756ffd8f19351,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+af717b41daa7f029a80a838ff02285db9de988e1161fc42a2af48ffc5d078c5c,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+b03ad774b1e663dcc7ee226cf217d42bd34f97f6fce6c1c76936a2c4810ff92e,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+be418ee184a966dd654ddaf61d857a3b9162c1ce08f259bcc87957373d50f914,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+c06e6905e6fac244cea281f546ec3b7c16d33dadab744b7b2e9a12d33c2938f3,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+c0b6a162cbeea4b33ed231100ddadf22812a5702725a8bb08f34e523a11eada8,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+c2e30ec1a96aefd2a5ccb5a6e98eee26229bf27a886328cb45a19a59c997b335,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+c3509a8d24c1199674eed61d2933bcedd5ce9cf9a3b7ca0381d978eac5e6d491,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+c3910afc0cd8c67b7441821c82e05ef2c7911f73d02bca86f285991ac663898c,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+c8ac9cd768a46d9e0db7affbd3d1d50eb0a603f4eab0bd5881102260ec9e1f06,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+cd0b69667368696f5825e60f9b914f79986641e1185797fa4770e9e57f009a29,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+d4083f6284f407d5b6de10f6b195630d99db449c36169cc2acd1a9b52cbb54a4,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+de0491f6c016e7e58776c06f4cc10a1fcf03801f9fb68fb1b0aac7d3f0a3bb95,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+e665fe5505ce1d774f4f139873606eafe631125b95a5492063aa14039299b0fa,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+e92b745a3defff04d5adc67270bcdf4bf593ceacd3f6026ca35ac22c7c4281b1,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+e9b106745a31d7ad4095dd87cf8f915cf600f929b6930b9ff3534826c649f803,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+ed81fbcce134faacb3e151d36d00a32f902d1e5977b2aaaa71738c68650af7bb,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+eeba7863a6fdd78fc9bdd492d741e2a5e670264f7dbcee6d07c8e9a72f0273d8,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+f31bdd069fe7966ae11be1f78ee5dd44445938856dd1df12379e0e84a6851f5c,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+fc5990f8f23147e5c604522b24f120690826a226d0316786ec206dfb4d0ddbe6,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+fd337180c03bdb368135e419d3345bbf1dc5e23c64e2f416bff6f4401dcd2758,malicious_file,yes,49554fde7424c31c.js,loader variant · URLScan response,
+180c3b1768ab1a6d7ba4105a691f33e030baf016907f654ebea5828a8d463fae,malicious_file,yes,"stealer, earlier build",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+845ac7d518592103f1f3197e6fc954cbc87f808e5912f5d2e6df919bcdb3cc4a,malicious_file,yes,"stealer, earlier build",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+8b5b6c1b43ce568f23410ee7d59870cc2dd86311e2d189f70415dec21f043135,malicious_file,yes,"stealer, earlier build",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+7ac4b0152e773c00ffcfb8925eeb116aa5be93ffded72133f540e42d209db6dd,malicious_file,yes,"stealer, earlier build",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+ad7f42475291eda7fe401d3a860e37532c65d60a5269d80c784f2b5ac0e8ec89,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+b4a77ecab16ded6544ca649d19166ee35e77341a8962cfe5b6bae9d2d83e5dca,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+dbe10931b917f37cdfb604dc9d48738c2d9e4fd0378e5a143f49981d12222d26,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+70beca0215b14ce9790eeb293c3ef22c8f5911417f9c03809227d7dd94b5ed04,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+e445bd804a51aa4be43bf9ba5cfc937b3c14d13c2ee3d219bb9721b701caf770,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+bff035fc101181ba58d85298dd8dfabd39e37142264ad01c9ec414d4d6253be8,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+3ff1d04e6f3ae4cee3d34ccb656522a9e155074dbaebb8cb86caec4d5f7dff40,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+ca83994f28ec0f722fc8321dfb47b5a70a1cc4f541b3a2b610bd9e37e645d8c5,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+c77c6ae3bcd5aaeb7b874cad3eeb7f441fecf742596f30dd1f0b4bde22a95e10,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+67d80b35e88f170e20a31493a8e0643f5d35df6babbd00a308bf3aaea80ea74b,malicious_file,yes,P7 stealer 3.1.18,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+8280cf2478379a7a2dce385f6450bf4f2576548d55d9b55f66494e79c900f2a9,malicious_file,yes,"second stealer, build 261202.1",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+ef676919d98637817c427eb0ac9be306221d7e0967dac958f2f252b73e5f5a92,malicious_file,yes,"second stealer, build 261202.1",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+073b5b412658b98fed631766d500e21e577ce19025a9cff2290aa3e90c960cac,malicious_file,yes,"server-list image, business-parent",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+6a000877af8db91c02a3fde5c981a4064ca17d880aafc4c2901b179883b31393,malicious_file,yes,iOS 18 and 26 loader,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+9136b7e4891a775d9dd21ec6025310874929648cc066eaafaf48772989d854a3,malicious_file,yes,P7 stealer 261112,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+ff81c1e2d610a3004ad57476f61ea18da91ad2f3114e0013d4e029e4fdedab98,malicious_file,yes,P7 stealer 261112,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+ed2e25a47994d57e7262ad1fb60685d2b6d4d6516c65cf45d7b4b2cead375e4e,malicious_file,yes,P7 stealer 261112,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+4cd31e5d8cc6bbf5ea0b25b1fd9e56f8d9cc191f4c4483445478fa81d7f7011e,malicious_file,yes,P7 stealer 261112,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+13de48e57bd299ccbcd857d72676bfb7c64e846be64520597133d0f27c66581c,malicious_file,yes,P7 stealer 261112,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+a2b73ef661fc90f3cb2c581fded5279350f2ea727f2de7b5744636ab431ad274,malicious_file,yes,P7 stealer 261112,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+16071df99cdcafb9c54ccb389c42ccb48045c2d03c24402fc6328c111c5f2d77,malicious_file,yes,P7 stealer 261112,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+61a0eed7e0770fc320f53092ef6fbc4c62fe7847dbcfa7da9adcb06926434df9,malicious_file,yes,iOS 18 loader,iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+c4106b5cc9a6cd75982b9018c7b6db8ded7a8b1e7aaf6ae210a8037c308e68ac,malicious_file,yes,"server-list image, prealloc-22-inner-tuiliu",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+4061f3e18658711be9810ef8c1c077ad88c3350995902cc509dd3deaf0ee71eb,malicious_file,yes,"server-list image, bee",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+373d0663baf6f193fc2a06540c0f9c0c568ee8de94c2320c79b985101d961b46,malicious_file,yes,"server-list image, ch-260922",iVerify,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+00ab6a73eff0f2345c66f9eb59d5976b7587c5384c3035d96271d0add3d535b8,malicious_file,yes,rce_loader.js,ScanMalware,https://scanmalware.com/h/273
+24f096b60f35ce486b75974c729d542b044296345a6885031a176309578f00e6,malicious_file,yes,Kit script,ScanMalware,https://scanmalware.com/h/273
+288dabca52744e7b3cd0684d5f5f0c49509fe2412f1c65a21745906f86152a2e,malicious_file,yes,tracker.js,ScanMalware,https://scanmalware.com/h/273
+4df20a173ae6da2291fd66cb28a165958a9a6f5998ef9a19e4e143b120f1a844,malicious_file,yes,rce_worker_18.6.js,ScanMalware,https://scanmalware.com/h/273
+5b3a1698a038603a9053cd373a763290ef663c713ac9ef4ce3c6fde67fc89309,malicious_file,yes,api-CNp9G-El.js,ScanMalware,https://scanmalware.com/h/273
+5fa66360681f005bf7e07aa1eebbd0163544bfafc02e5cc4e7938f182848d675,malicious_file,yes,platform_module.js,ScanMalware,https://scanmalware.com/h/273
+71fe83847cdaf8c4d6c1aca90078dc4021cb96010062279d26338f06b4a7ba06,malicious_file,yes,rce_worker_18.4.js,ScanMalware,https://scanmalware.com/h/273
+92c7d246d2c163c076f783dcc19f87f5b9b9ac301b106b87a7aaea9346ce0052,malicious_file,yes,rce_module.js,ScanMalware,https://scanmalware.com/h/273
+af7fabd15414516af78b0c3791dd422e4b1ef5e482a001029e2b59e3c61e7310,malicious_file,yes,utility_module.js,ScanMalware,https://scanmalware.com/h/273
+c1bc06ebf7c75160d05a9dfeac10b869b2893576398731aa04e4eee3346ac6d8,malicious_file,yes,Kit script,ScanMalware,https://scanmalware.com/h/273
+fc1f0fe6dd3ca92d9a20efd847ea351f1bb1122e4d5bb5e5546129c3e3feb543,malicious_file,yes,unified_loader.js,ScanMalware,https://scanmalware.com/h/273
+301857c660ba4bff12274dacc1fe02153eb40355bc23764d99cc4845c499eacc,malicious_file,yes,nb_daemon.dylib implant,MalwareBazaar · URLScan response,https://bazaar.abuse.ch/sample/301857c660ba4bff12274dacc1fe02153eb40355bc23764d99cc4845c499eacc/
+aece44fa31dcc28f6cc050a1cc0790ec12877fa0e6f558f9f3ea272ba348437b,malicious_file,yes,nb_daemon.dylib implant,URLScan response,
+07b85d502488436a82cab5c06d233c489d0717e67b6dd8475c5311a8575a1148,malicious_file,yes,nb_daemon.dylib implant,URLScan response,
+61a17ab80596d99c85a40a3cca4c401b24e64d0ed45359ab6940eb5df30a6110,malicious_file,yes,poisoned 6-btn-1.js,globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+b5ae59005cf596f30b5a2f58adfb679986e0355d4f479acd6eb0ba54a8c1139a,malicious_file,yes,weifile.html,globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+65f36adef5e3dbbe2dbd81be62085555d8c629dcde581dd809810801db831346,malicious_file,yes,"index.js, Coruna stage loader shared by many operators",globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+399a93d73ca6be986385e8d6712a098a95c6a4cd4bad27c58ee3a401cf506ada,malicious_file,yes,"frame.html, aj subdomain version",globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+6f6f382a8857741a1f627684b8eafc95d5fbd3c5dd73a522cdee91e698b60f93,malicious_file,yes,"frame.html, .icu version",globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+10dbab0e2d36797bf9cb45c971250f92e41d8c4650c6f43dc28f0a6bc2732ca5,malicious_file,yes,injected nginx 404 page,globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+9921f3fd558fa138aee2e10ee62498e71f7d90c7e2eb79393ac4c74f35ce230e,malicious_file,yes,injected nginx 410 page,globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+fd2805c8e118a243aa4e52c45b396bcee9bddcadea0e2b8025d17500361dff22,malicious_file,yes,injected nginx 403 page,globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+2c0574d079c18eb0709c734632596319919a26b097ba0dfcecbc5f3839c1d930,malicious_file,yes,"injected nginx 404 page, static iframe",globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+bd3974beba48f6790a01ccc3495bdf64800a28aba3beadbc44ed14300f116ae5,malicious_file,yes,"zml.js, 748 bytes",globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+85b50a627c3bf49332dfaebe695e5eef8e17dc09c3ff6147bd6a3806a260cda3,malicious_file,yes,"zml.js, 747 bytes",globalso · Ohey,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+22dc082513d0e9e27ad7eef692fac0eb791a88da5692fb686838298fc492436d,malicious_file,yes,"route.js, channel D.B.B1",weifile kit · Ask Haris,https://intel.askharis.com/global/ah-gl-2026-008/
+9035a9aa41884f0f7c7272f9ca5e5ef42b02ca31ec0f6a3723e55dbb7cbf71e2,malicious_file,yes,"weifile.html, channel D.B.B1",weifile kit · Ask Haris,https://intel.askharis.com/global/ah-gl-2026-008/
+cc75a05d161096e37ba90bcc60ccfd87fe41fb17599b53926614bb78329e6136,operator_panel_file,no,DeviceDetail-atDJAfZk.js.txt,Operator panel assets,
+577bded091ab486f409e8c71241652aa2cafd947ca0ab08af64283f5ae75bf5b,operator_panel_file,no,Wallets-BvCZbE9b.js.txt,Operator panel assets,
+772c41d07ad70a27c636f58ae7b8c179ae575da096e58f6234e85cc3efc9ed3a,operator_panel_file,no,WhatsApp-Dxe_B7x5.js.txt,Operator panel assets,
+b86b663ca967656570ff579d417585c24cb6d10f82e5712b12f0c9d9a579fe34,operator_panel_file,no,/adm/login page of the Wecode panel,Operator panel assets,

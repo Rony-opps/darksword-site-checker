@@ -1,0 +1,477 @@
+value,type,role,detection,evidence,first_seen,last_seen,source_url,source_table
+092ak.top,domain,unclassified,no,Destination recorded in network traffic,2026-09-23,2026-10-18,,delivery hosts
+103.112.97.105,ipv4,exploit_delivery,yes,"Exploit server for the typescripthub router and DarkSword frames, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+103.112.97.37,ipv4,unclassified,no,"Server of lure sites run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+103.214.172.14,ipv4,exploit_delivery,yes,Exploit server reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+103.41.19.130,ipv4,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+108-61-117-197.sslip.io,domain,exploit_delivery,yes,"Exploit delivery host on port 8443, reported by Ask Haris",,,https://intel.askharis.com/global/ah-gl-2026-008/,delivery hosts
+108.61.117.197,ipv4,exploit_delivery,yes,"Exploit delivery server on port 8443, reported by Ask Haris",,,https://intel.askharis.com/global/ah-gl-2026-008/,delivery hosts
+136.0.246.91,ipv4,exploit_delivery,yes,Exploit server reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+136.113.106.136,ipv4,reported_indicator,no,iVerify indicator for the Optimizely incident. Hosted 1688360.cc in November and may be a shared cloud address.,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+139.162.20.194,ipv4,exploit_delivery,yes,exploit and payload server,,,,delivery hosts
+149.88.68.183,ipv4,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+154.12.94.234,ipv4,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/17545601-036e-44f5-bcea-43fad84b0b5d,delivery hosts
+154.36.165.45,ipv4,exploit_delivery,yes,Exploit server reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+164.5.249.47,ipv4,exploit_delivery,yes,exploit host origin,,,,delivery hosts
+1688360.cc,domain,c2,yes,"Main C2 server in the Optimizely incident, listed by Report URI. Role reported by iVerify",2026-11-16,2026-11-16,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+176-65-144-135.sslip.io,domain,exploit_delivery,yes,embed.js on the Stands website,2026-12-26,2026-12-28,,delivery hosts
+176.122.158.82,ipv4,exploit_delivery,yes,Exploit server reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+176.65.144.135,ipv4,exploit_delivery,yes,"embed.js server in the Stands incident, also reported by Anurag",,,https://x.com/Malwarehunterr/status/2137833902819656031,delivery hosts
+180.178.51.210,ipv4,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+186.241.66.37,ipv4,exploit_delivery,yes,"Exploit server for the scriptcachehub router and DarkSword frames, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+186.241.79.230,ipv4,unclassified,no,"Server of lure sites run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+186.244.241.174,ipv4,c2,yes,exploit C2 and control services,,,,delivery hosts
+191.223.218.248,ipv4,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+192.241.169.77,ipv4,exploit_delivery,yes,Exploit server reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+1hhun6r2-q.rest,domain,exploit_delivery,yes,Kit host reported by iVerify,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+1x8gmjbdq3tepgr.icu,domain,supporting_service,no,IP-sync API,,,,delivery hosts
+1y69gy2mdzaltz1.icu,domain,reported_indicator,no,Report URI indicator for the Optimizely incident,,,,delivery hosts
+206.187.222.79,ipv4,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+20hk6kyjca7dg69.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+23-137-251-169.nip.io,domain,exploit_delivery,yes,NMGO HTML frame and loader,2026-12-28,2026-12-29,,delivery hosts
+23.137.251.169,ipv4,exploit_delivery,yes,Exploit server reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+2695ce4lgeh-ncrwdrci0.org,domain,c2,yes,P7 visitor beacon on sites loading the kit.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+27.102.114.210,ipv4,exploit_delivery,yes,exploit and payload host serving nb_daemon.dylib,2026-12-07,2026-12-08,,delivery hosts
+2tk1o2d6xrebzjo.icu,domain,exploit_delivery,yes,Kit host reported by iVerify,2026-11-28,2026-12-10,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+2whcg8c7y2hnvty.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+30krubju1dfpds9.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+34.87.36.58,ipv4,reported_indicator,no,iVerify indicator for the Optimizely incident. Hosted eil786npto9u5bq.icu in November and may be a shared cloud address.,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+34.96.213.201,ipv4,reported_indicator,no,iVerify indicator for the Optimizely incident. Hosted 5vobauua3ojpklx.icu in November and may be a shared cloud address.,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+38.14.248.181,ipv4,unclassified,no,"Server of lure sites run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+3cmelodybeginy.com,domain,c2,yes,P7 stealer C2 upload server (bee).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+3llqm27abwpzmfd.cc,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-12-15,2026-12-15,https://scanmalware.com/h/273,delivery hosts
+45.200.16.159,ipv4,exploit_delivery,yes,"Exploit delivery server of ldysalol.top on 20 December, reported by Ask Haris",,,https://intel.askharis.com/global/ah-gl-2026-008/,delivery hosts
+45.76.180.209,ipv4,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+47.86.26.206,ipv4,c2,yes,"Default C2 proxy controller of one build, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+47wy5ngzul2dfjl.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+4uda1n18wkfeta2.icu,domain,exploit_delivery,yes,Kit host reported by iVerify,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+50.114.59.16,ipv4,exploit_delivery,yes,Exploit server reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+5748077163.shenma.my,domain,unclassified,no,Destination recorded in network traffic,2026-12-01,2026-12-22,,delivery hosts
+578w5.com,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/008b8306-4775-4605-8b6a-baf41720639e,delivery hosts
+5vobauua3ojpklx.icu,domain,exploit_delivery,yes,"Exploit router in the Optimizely incident, listed by Report URI. Role reported by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+607-negvzsjnse-0xfdj8fm2.icu,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+64.83.25.179,ipv4,exploit_delivery,yes,Exploit server reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+666.flods.cyou,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/a3d2f2cf-71a6-404c-a5e0-5e77f231c0c2,delivery hosts
+66ds.lol,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+6f17mdd8vzki5o8.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+7fs6ykkmeetvzco.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+7ozehoqxp81ktjc-1431517582.cos.ap-guangzhou.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+80yu.com,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/ae2c21cd-950c-42b9-862c-bc61982e8b95,delivery hosts
+85.239.144.252,ipv4,operator_panel,no,"Earlier operator panel host of the kit used on Khaleej Times, reported by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+8.216.40.189,ipv4,exploit_delivery,yes,"Exploit delivery server of trxusdtvip.com on 20 December, reported by Ask Haris",,,https://intel.askharis.com/global/ah-gl-2026-008/,delivery hosts
+8df9.cc,domain,supporting_service,no,"IP-sync API in a disabled Coruna page, reported by C2Hunters",,,https://c2huntersresearch.com/blog/2026-09/inside-one-attackers-server/,delivery hosts
+92-246-136-132.nip.io,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/a14186bf-8fee-4938-8a2a-ba4cfeb015a4,delivery hosts
+92.118.231.139,ipv4,c2,yes,DarkSword C2 panel reported by VULONE,,,https://vulone.com/blog/inside-a-russian-language-darksword-c2-running-an-iphone-exploit-factory,delivery hosts
+93.152.209.21,ipv4,exploit_delivery,yes,Kit host reported by iVerify,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+94-26-0-117.sslip.io,domain,exploit_delivery,yes,"embed.js on the SCA Bogotá website, reported by Anurag",2026-12-24,2026-12-29,https://x.com/Malwarehunterr/status/2137833902819656031,delivery hosts
+94.26.0.117,ipv4,exploit_delivery,yes,embed.js server reported by Anurag,,,https://x.com/Malwarehunterr/status/2137833902819656031,delivery hosts
+9kqoh1fxnakt5qu-1420397253.cos.ap-singapore.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+9u51nqxakdzcats.icu,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+a111.life,domain,exploit_delivery,yes,Coruna frame host reported by Zimperium,,,https://zimperium.com/blog/inside-coruna-and-darksword-chains-from-web-lures-to-ios-exploitation,delivery hosts
+a.52dsgame.xyz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/659ab5cc-3a73-44ec-bb24-37712b530a74,delivery hosts
+aa.3mt0a.com,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/05e7f62a-8bd3-4da1-8db9-150bb27e54fd,delivery hosts
+adm.scriptcachehub.com,domain,operator_panel,no,"Redirect to the operator panel, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+adm.typescripthub.com,domain,operator_panel,no,"Redirect to the operator panel, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+admin21.fvbonk.buzz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/c8105ad6-7c58-4b25-8947-a2f598a20dd0,delivery hosts
+admin.58hs.space,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/720428fb-c759-4fad-8bc7-a55047ae389a,delivery hosts
+admin.92haoyun.icu,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/3ae9717f-a33e-4b6b-80c7-4068e2d3d897,delivery hosts
+admin.aabtc.com,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/d4e2234f-728e-4e29-b110-8acc86f1481d,delivery hosts
+admin.ayxpg.com,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+admin.ccc999aa8.vip,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/9eb9f1ce-2813-44a9-b159-079e364f3b08,delivery hosts
+admin.fjksjfsfjs.xyz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/25b855df-4705-4279-ab56-7ef73d847486,delivery hosts
+admin.fvbonk.buzz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/75412946-14b9-44de-9976-387edeb4011c,delivery hosts
+admin.goldsir.vip,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/e13092d9-6ce5-417e-8404-4b5ac59fb903,delivery hosts
+admin.yhyl166.com,domain,unclassified,no,Destination recorded in network traffic,2026-12-23,2026-12-23,,delivery hosts
+admin.yydd88.com,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/abf47907-f028-4055-8204-0011bb7acba7,delivery hosts
+adminetole.icu,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+aezxat.cc,domain,exploit_delivery,yes,Delivery host reported by Anurag,2026-11-01,2026-12-28,,delivery hosts
+afazxcr.xyz,domain,unclassified,no,Destination recorded in network traffic,2026-10-17,2026-10-17,,delivery hosts
+aj.scriptcachehub.com,domain,exploit_delivery,yes,"DarkSword exploit host for iOS 18, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+aj.typescripthub.com,domain,exploit_delivery,yes,"DarkSword exploit host for iOS 18, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+ajax.googleapls.com,domain,exploit_delivery,yes,Injected script host reported by Zimperium,2026-02-15,2026-12-20,https://zimperium.com/blog/inside-coruna-and-darksword-chains-from-web-lures-to-ios-exploitation,delivery hosts
+akujeh.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-26,2026-11-19,,delivery hosts
+api.ihodoo.com,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-11-20,2026-11-30,https://scanmalware.com/h/273,delivery hosts
+apple-relay.net,domain,exploit_delivery,yes,exploit and payload host,2026-11-23,2026-11-30,,delivery hosts
+auuabuub.top,domain,exploit_delivery,yes,Kit host reported by iVerify,2026-12-05,2026-12-05,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+awake1combine9q.net,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+b4bchm8h92o3bnt.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+b4necuk9c3.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-10-09,2026-10-10,,delivery hosts
+b5ido-8qg3j96fsd1.lol,domain,unclassified,no,Indexed contact (see relationships),2026-12-10,2026-12-29,,delivery hosts
+bafkav.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-22,2026-12-16,,delivery hosts
+bastkh.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-04,2026-12-08,,delivery hosts
+bb.ttyyk.shop,domain,unclassified,no,Destination recorded in network traffic,2026-09-17,2026-09-17,,delivery hosts
+beef-3jzairport.net,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+bjboibqsdf.s3.eu-south-1.amazonaws.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+blackon.rest,domain,unclassified,no,Indexed contact (see relationships),,,,delivery hosts
+bmmjiw1tatr9cgggfpamzjih00k.oss-ap-northeast-2.aliyuncs.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+bodpp.com,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-12-04,2026-12-19,https://scanmalware.com/h/273,delivery hosts
+boy-excess7jno.org,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+bpbdwl.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-19,2026-12-28,,delivery hosts
+btg6rgvsux857tm-1431517582.cos.ap-chengdu.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+btrf36.cc,domain,c2,yes,Beacon endpoint in the fingerprinting script,,,,delivery hosts
+btvm888.xyz,domain,exploit_delivery,yes,exploit and payload host,2026-12-21,2026-12-21,,delivery hosts
+bymhrc.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-29,2026-11-29,,delivery hosts
+c21.fvbonk.buzz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/95ad20c7-9c2e-4f92-bac4-d51d46a0cc5c,delivery hosts
+c21.xhwlkj.icu,domain,exploit_delivery,yes,Coruna router and frame host referenced by a wallet-alert site. Urlyze recorded three failed requests on 24 December 2026 while the Safari prompt was disabled.,2026-12-22,2026-12-23,https://app.urlyze.io/scan/c5f954ef-0689-4e85-be31-477ed24b4269 https://urlyze.io/blog/before-the-exploit-coruna-darksword-iphone/,delivery hosts
+c2.dwjxq.com,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+c2.fvbonk.buzz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/d505435a-db26-4d26-87bf-1a45decb4fe4,delivery hosts
+c2.imhaihaicn.com,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+c2.reg3ork.bond,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-12-05,2026-12-05,https://scanmalware.com/h/273,delivery hosts
+c2.wisecieaner.com,domain,exploit_delivery,yes,exploit and payload host serving nb_daemon.dylib,2026-12-29,2026-12-29,,delivery hosts
+c2.xkqz.pw,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+c2.yydd88.com,domain,exploit_delivery,yes,exploit and payload host serving nb_daemon.dylib,2026-12-17,2026-12-17,,delivery hosts
+c2c.mcbo.live,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/ac542bfe-7982-4858-93c1-c9d5aadfc370,delivery hosts
+c3jfkx.i0s.io,domain,unclassified,no,Destination recorded in network traffic,2026-11-06,2026-12-21,,delivery hosts
+c512l53wklxd6g6.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+c.0tx.bar,domain,unclassified,no,Destination recorded in network traffic,2026-12-21,2026-12-23,,delivery hosts
+c2.0tx.bar,domain,unclassified,no,Destination recorded in network traffic,2026-12-22,2026-12-22,,delivery hosts
+c.vexasms.org,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/7524138d-18ac-43ac-9730-2bf62f64379b,delivery hosts
+ca4p13b0iulw24y.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+ca.p-9.cc,domain,unclassified,no,Destination recorded in network traffic,2026-08-12,2026-08-12,,delivery hosts
+caik.my,domain,c2,yes,"Collection destination named in kit files, according to code comments published by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+cais.my,domain,c2,yes,"Collection destination named in kit files, according to code comments published by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+cccrn.top,domain,unclassified,no,Destination recorded in network traffic,2026-05-15,2026-07-16,,delivery hosts
+ccsigen321qc.com,domain,c2,yes,DarkSword C2 reported by Zimperium,,,https://zimperium.com/blog/inside-coruna-and-darksword-chains-from-web-lures-to-ios-exploitation,delivery hosts
+cdn-jsname.it.com,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+cdn.blockchainrpc.click,domain,operator_panel,no,Operator login page captured by 0x6rss.,,,https://github.com/0x6rss/ios-threats-in-the-wild/tree/8b4b6bf7d9ce380d842116c183a5885a1b483a18/c2-structure-and-features https://urlscan.io/result/01a22e85-2f7f-70fd-b605-1b4a8a277c66/,delivery hosts
+cdn.data-2935.com,domain,intermediate,no,Secondary 51LA script,2026-06-19,2026-12-29,,delivery hosts
+cdn.static-microsoft.com,domain,exploit_delivery,yes,direct lure and exploit host,,,,delivery hosts
+cdnleap.net,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+cf.rne8b0wt5znenjp.xyz,domain,exploit_delivery,yes,Backup delivery host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+cfiunxbmdm.monster,domain,exploit_delivery,yes,Kit host reported by iVerify,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+chain.c2.88x88.vip,domain,unclassified,no,Destination recorded in network traffic,2026-12-21,2026-12-21,,delivery hosts
+chainvex.cam,domain,unclassified,no,Destination recorded in network traffic,2026-10-14,2026-10-14,,delivery hosts
+chatgptnewtab.com,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+chlmbt.cc,domain,c2,yes,"P7 C2 upload server, earlier build.",,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+chunfe.cc,domain,unclassified,no,Destination recorded in network traffic,2026-08-03,2026-08-03,,delivery hosts
+cktcgf.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-29,2026-11-28,,delivery hosts
+classi.amzc89hl.com,domain,exploit_delivery,yes,exploit and payload host,2026-11-27,2026-12-29,,delivery hosts
+cmnm.cc,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+cnzz-b0u.cc,domain,unclassified,no,Destination recorded in network traffic,2026-05-22,2026-05-22,,delivery hosts
+connect-issue8l.com,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+contract8.work,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+cvwsac.i0s.io,domain,unclassified,no,Destination recorded in network traffic,2026-12-21,2026-12-21,,delivery hosts
+cwconm.com,domain,unclassified,no,Destination recorded in network traffic,2026-03-30,2026-06-12,,delivery hosts
+dad3yfm3.ab124.live,domain,unclassified,no,Destination recorded in network traffic,2026-11-01,2026-11-01,,delivery hosts
+dailyblockreport.com,domain,exploit_delivery,yes,exploit and payload host,2026-10-20,2026-12-12,,delivery hosts
+danger0fanzmo7.io,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+ddjbbu.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-03,2026-12-22,,delivery hosts
+de7337.i0s.io,domain,unclassified,no,Destination recorded in network traffic,2026-12-08,2026-12-08,,delivery hosts
+deni42.cam,domain,unclassified,no,Destination recorded in network traffic,2026-12-17,2026-12-17,,delivery hosts
+dent.forgeagency.site,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/faa39792-8f89-449e-be7b-9144e6ccca29,delivery hosts
+disu.org.cn,domain,c2,yes,TLS/DNS name for original C2,,,,delivery hosts
+dogedrop.fun,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+dotbdv.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-26,2026-11-24,,delivery hosts
+dragoonxx.top,domain,unclassified,no,Indexed contact (see relationships),2026-12-22,2026-12-22,,delivery hosts
+drastic5myth9o.net,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+ds.qavrix.vip,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-10-27,2026-12-24,https://scanmalware.com/h/273,delivery hosts
+ds.trc006.com,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-11-26,2026-11-26,https://scanmalware.com/h/273,delivery hosts
+ds.ulmarex.com,domain,unclassified,no,Destination recorded in network traffic,2026-12-21,2026-12-21,,delivery hosts
+ds.uno7nxndqh67oew5.lol,domain,unclassified,no,Destination recorded in network traffic,2026-12-07,2026-12-16,,delivery hosts
+ds.zunelp.vip,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-09-25,2026-12-21,https://scanmalware.com/h/273,delivery hosts
+dtbmp.icu,domain,unclassified,no,Destination recorded in network traffic,2026-11-25,2026-12-04,,delivery hosts
+duomss.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-15,2026-12-05,,delivery hosts
+e0lfdbmnguqbk3o-1420397253.cos.ap-hongkong.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+earlyopinion9d.net,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+eavalidaddi2te.net,domain,c2,yes,P7 stealer C2 upload server (prealloc-22-inner-tuiliu).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+ebzgddobsbv.sbs,domain,exploit_delivery,yes,Kit host reported by iVerify,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+ecdn6-nc.globalso.com,domain,legitimate_service,no,Legitimate globalso CDN hostname that served a poisoned 6-btn-1.js in December. Match the file hash instead.,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+ecdn6.globalso.com,domain,legitimate_service,no,Legitimate globalso CDN hostname that served a poisoned 6-btn-1.js in December. Match the file hash instead.,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+ed3zye4jep.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-11-07,2026-11-07,,delivery hosts
+editq2l2ej9i11w-1431517582.cos.ap-singapore.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+eil786npto9u5bq.icu,domain,exploit_delivery,yes,"Exploit router in the Optimizely incident, listed by Report URI. Role reported by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+ex0tqccmfg2qwv8.icu,domain,exploit_delivery,yes,exploit and payload host,2026-12-25,2026-12-25,,delivery hosts
+f5vfk919lbs4mxi31svpbrrtvak.oss-cn-hongkong.aliyuncs.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+fancyseed53gj2.com,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+fc.rsqqq.top,domain,exploit_delivery,yes,Backup delivery host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+fdzxs.icu,domain,unclassified,no,Destination recorded in network traffic,2026-11-27,2026-12-04,,delivery hosts
+feedbuzzly.com,domain,unclassified,no,Destination recorded in network traffic,2026-12-18,2026-12-23,,delivery hosts
+feiawe3dnq1.com,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+feidud.cc,domain,c2,yes,"P7 C2 upload server, earlier build.",,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+fh001.usdtio.cc,domain,unclassified,no,Destination recorded in network traffic,2026-09-28,2026-09-28,,delivery hosts
+file.cdnfile.io,domain,legitimate_service,no,Legitimate globalso CDN hostname that served a poisoned 6-btn-1.js in December. Match the file hash instead.,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+filmstrike88xz.com,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+fixsc.eu.cc,domain,exploit_delivery,yes,exploit and payload host serving nb_daemon.dylib,2026-11-17,2026-11-17,,delivery hosts
+fk-94e.pages.dev,domain,exploit_delivery,yes,exploit and payload host,2026-08-22,2026-11-13,,delivery hosts
+fk.mfkp1.top,domain,exploit_delivery,yes,exploit and payload host,2026-09-17,2026-09-17,,delivery hosts
+flnlwx.cc,domain,c2,yes,"P7 C2 upload server, earlier build.",2026-12-24,2026-12-24,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+fobwdu.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-22,2026-11-22,,delivery hosts
+forge-agency.tech,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/2ae6eb2f-a498-4c4b-963a-fcfff58e4dff,delivery hosts
+forgeagency.site,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/b149c653-57b2-4588-8fdf-ec0d823b944c,delivery hosts
+friendt3ibeaugust.net,domain,c2,yes,P7 stealer C2 upload server (prealloc-22-inner-tuiliu).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+fvbonk.buzz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/9d99b1fd-4978-4184-b8cf-4f2470dd30cf,delivery hosts
+fvlep.icu,domain,unclassified,no,Destination recorded in network traffic,2026-11-22,2026-11-22,,delivery hosts
+fzrpbehgaw.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-10-26,2026-10-26,,delivery hosts
+g1e9cnvdr4nityn.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+galaagame.cc,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+ganh63mks3ys.icu,domain,exploit_delivery,yes,Kit host reported by iVerify,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+gewc61.cc,domain,unclassified,no,Destination recorded in network traffic,2026-09-08,2026-09-22,,delivery hosts
+globalinktrade.cc,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+glove2februaryt.com,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+gm38duxoihbmy5o.icu,domain,reported_indicator,no,Report URI indicator for the Optimizely incident,,,,delivery hosts
+golden-digger.art,domain,exploit_delivery,yes,exploit and payload host,2026-11-15,2026-11-15,,delivery hosts
+goldsolana.shop,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-11-20,2026-12-24,https://scanmalware.com/h/273,delivery hosts
+goodone22mexte.com,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+gooseg0rcombine.com,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+gq26uzx2.ab124.live,domain,unclassified,no,Destination recorded in network traffic,2026-12-02,2026-12-05,,delivery hosts
+gukur.icu,domain,unclassified,no,Destination recorded in network traffic,2026-12-09,2026-12-13,,delivery hosts
+gwdf1oh3dseittbqmdqsbeoem0i.oss-ap-southeast-1.aliyuncs.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+h67329vrzrzsmc.top,domain,exploit_delivery,yes,Kit host reported by iVerify,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+have-exotic3zz.net,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+hdios.cn,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+hdn6.top,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-12-10,2026-12-27,https://scanmalware.com/h/273,delivery hosts
+healthc2.translatevv.com,domain,c2,yes,DarkSword post-exploitation C2,,,,delivery hosts
+hiljbyviqo-xrrnvo74t-lzoiqv4m.s3.ap-southeast-1.amazonaws.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+hq.ab124.live,domain,unclassified,no,Destination recorded in network traffic,2026-11-25,2026-11-27,,delivery hosts
+hrzqyx.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-20,2026-11-20,,delivery hosts
+hsnxjtw.click,domain,exploit_delivery,yes,Kit host reported by iVerify,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+ht.0fykj.com,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+hudiea.cc,domain,c2,yes,"P7 C2 upload server, earlier build.",,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+huie90.cc,domain,unclassified,no,Destination recorded in network traffic,2026-08-16,2026-08-16,,delivery hosts
+hukate.top,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/c597e6bf-61ce-4347-a681-317ab9f0a2e7,delivery hosts
+hvrjp.icu,domain,unclassified,no,Destination recorded in network traffic,2026-12-07,2026-12-07,,delivery hosts
+hx.winkbos.top,domain,c2,yes,Visitor beacon reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+i0s.io,domain,unclassified,no,Destination recorded in network traffic,2026-10-19,2026-10-26,,delivery hosts
+i.131422.com,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-10-12,2026-10-12,https://scanmalware.com/h/273,delivery hosts
+ictjr89aq9i7ymo-1420397253.cos.ap-beijing.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+idlpgh.cc,domain,unclassified,no,Destination recorded in network traffic,2026-12-01,2026-12-01,,delivery hosts
+igszb.icu,domain,unclassified,no,Destination recorded in network traffic,2026-11-27,2026-12-19,,delivery hosts
+imjaab0mb3lp5sk-1431517582.cos.ap-seoul.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+ios-hack.icu,domain,c2,yes,"Fallback C2 server named in boot.js in the Optimizely incident, listed by Report URI. Role reported by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+ios88.my,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-12-03,2026-12-03,https://scanmalware.com/h/273,delivery hosts
+ios.1dxjd5otdpguvml.cfd,domain,unclassified,no,Indexed contact (see relationships),,,,delivery hosts
+ios.52dsgame.xyz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/b4f36cd3-d02d-43f4-82d2-8299b5007dd5,delivery hosts
+ios.58hs.space,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/b5879985-a752-4bf1-bb01-ddb1b4ec4553,delivery hosts
+ios.flyjj03.icu,domain,unclassified,no,Destination recorded in network traffic,2026-11-19,2026-12-25,,delivery hosts
+ios.hdios.cn,domain,unclassified,no,Destination recorded in network traffic,2026-09-22,2026-09-22,,delivery hosts
+iosusclient.icu,domain,unclassified,no,Destination recorded in network traffic,2026-11-19,2026-12-13,,delivery hosts
+ironafrica.cc,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+iyegjb.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-03,2026-11-26,,delivery hosts
+ja.a-j.cc,domain,unclassified,no,Destination recorded in network traffic,2026-09-12,2026-09-12,,delivery hosts
+javascript.skin,domain,exploit_delivery,yes,exploit and payload host,2026-10-19,2026-10-27,,delivery hosts
+je4ft3gn8vxudum.icu,domain,c2,yes,"Fallback C2 server named in boot.js in the Optimizely incident, listed by Report URI. Role reported by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+jfekcm.cc,domain,unclassified,no,Destination recorded in network traffic,2026-12-03,2026-12-03,,delivery hosts
+jgaympfeufvn8mu.icu,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-12-13,2026-12-21,https://scanmalware.com/h/273,delivery hosts
+jhgawba34.app,domain,exploit_delivery,yes,exploit frame host,,,,delivery hosts
+js.apiforxwork.com,domain,intermediate,no,intermediate iframe host,,,,delivery hosts
+js.apiforxwork.net,domain,unclassified,no,Destination recorded in network traffic,2026-10-12,2026-10-12,,delivery hosts
+jsyqjj.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-27,2026-11-25,,delivery hosts
+jubcsv.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-28,2026-11-28,,delivery hosts
+k68k.xyz,domain,c2,yes,Default C2 host in iOS 26 kit files,,,,delivery hosts
+k7k8.pages.dev,domain,unclassified,no,Destination recorded in network traffic,2026-12-28,2026-12-28,,delivery hosts
+kacdt5rd9z.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-11-06,2026-11-21,,delivery hosts
+kbaksi.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-14,2026-11-27,,delivery hosts
+kdahdsa.net,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+kdfhdg.cc,domain,unclassified,no,Destination recorded in network traffic,2026-12-16,2026-12-16,,delivery hosts
+kejzqaw8umzn0om.icu,domain,c2,yes,DNS name associated with original C2,,,,delivery hosts
+kforf1a5jzevsao1sne8vstqv0.oss-ap-northeast-2.aliyuncs.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+kkk.wyincc.com,domain,exploit_delivery,yes,exploit frame host,,,,delivery hosts
+kq7bstractfluid.info,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+kskjd123dsxxds.cfd,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-09-20,2026-11-21,https://scanmalware.com/h/273,delivery hosts
+l7bcsnwc7nzr3uo.icu,domain,c2,yes,"Coruna telemetry host in the Optimizely incident, listed by Report URI. Role reported by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+land21.fvbonk.buzz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/7b1592cc-d446-47e8-ba74-821a35fee359,delivery hosts
+land.bitttcoin.xyz,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-11-09,2026-12-18,https://scanmalware.com/h/273,delivery hosts
+land.fvbonk.buzz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/09317d6f-a32e-4467-b6bc-8bd704a788cb,delivery hosts
+land.goldsir.vip,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/5ded06e8-5408-4c07-9c80-fa145bb57960,delivery hosts
+land.hillpay.net,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+land.ios2026.cc,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-12-29,2026-12-29,https://scanmalware.com/h/273,delivery hosts
+land.k8n8.shop,domain,unclassified,no,Destination recorded in network traffic,2026-12-06,2026-12-29,,delivery hosts
+land2.shortsvip.com,domain,exploit_delivery,yes,Anurag reported the loader path /v3/rce_loader.js on this hostname and on 95.40.205.186 on 27 December 2026. The hostname was reported offline at the time.,,,https://x.com/Malwarehunterr/status/2137262509056999890,delivery hosts
+landetole.icu,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+lanternclip.live,domain,unclassified,no,Destination recorded in network traffic,2026-11-07,2026-12-13,,delivery hosts
+lcdark.online,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+ld.p-9.cc,domain,unclassified,no,Destination recorded in network traffic,2026-08-11,2026-08-11,,delivery hosts
+ldysalol.top,domain,exploit_delivery,yes,Kit host reported by Ask Haris,2026-12-25,2026-12-27,https://intel.askharis.com/global/ah-gl-2026-008/,delivery hosts
+legal3djpullij.com,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+lengleng5.xyz,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",2026-10-24,2026-11-18,https://scanmalware.com/h/273,delivery hosts
+lgxklbgqojd0qx5.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+lgzs56.cam,domain,unclassified,no,Destination recorded in network traffic,2026-12-23,2026-12-23,,delivery hosts
+linkforge.cc,domain,reported_indicator,no,Report URI indicator for the Optimizely incident,,,,delivery hosts
+livenove.sbs,domain,unclassified,no,Destination recorded in network traffic,2026-05-08,2026-05-08,,delivery hosts
+lj0agflagwp0ik.net,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+lubodomdlya.com,domain,unclassified,no,Destination recorded in network traffic,2026-12-17,2026-12-29,,delivery hosts
+luckyminer01.cc,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+luckyminer02.cc,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+luckyminer03.cc,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+luckyminer04.cc,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+luckyminer.cc,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+lunpavi.cc,domain,exploit_delivery,yes,Delivery host reported by Ask Haris,,,,delivery hosts
+luxebooking.cc,domain,exploit_delivery,yes,Delivery host reported by Ask Haris,,,,delivery hosts
+lzios.shop,domain,exploit_delivery,yes,Kit host reported by iVerify,2026-11-03,2026-12-10,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+m7lr8cmb4chvawp.top,domain,exploit_delivery,yes,exploit and template host,,,,delivery hosts
+m.danawo.top,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+m.fernill.autos,domain,c2,yes,Visitor beacon reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+mail.colai.moscow,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/239a3681-c237-4f52-bc69-a095c37215aa,delivery hosts
+marketingstatistics-tracker.com,domain,exploit_delivery,yes,exploit and payload host,2026-12-11,2026-12-23,,delivery hosts
+mebcztv.s3.us-east-1.amazonaws.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+mengnan2024.icu,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+meoqxh.cc,domain,unclassified,no,Destination recorded in network traffic,2026-12-28,2026-12-28,,delivery hosts
+message-13panic.org,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+mkl3.xyz,domain,c2,yes,Default log host in iOS 26 kit files,2026-07-10,2026-09-12,,delivery hosts
+mmnm.men,domain,unclassified,no,Destination recorded in network traffic,2026-10-22,2026-10-24,,delivery hosts
+mnbreytv.s3.us-west-2.amazonaws.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+mnqpaf3krwyfmmo-1420397253.cos.ap-seoul.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+mnxy.me,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+nail.forgeagency.site,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/6ebfe418-f0b4-4672-afbd-fb00b805d2ae,delivery hosts
+nav.scriptcachehub.com,domain,operator_panel,no,"Access gate in front of the operator panel, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+ncrhs4rgw10p0uo.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+nfhz6f2pl1izzr6.icu,domain,exploit_delivery,yes,Delivery host reported by VirusTotal,,,,delivery hosts
+ngrci.icu,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+nhju8wtvu3.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-10-29,2026-11-01,,delivery hosts
+nivixati.click,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+nk9zswnakn4tsn0.icu,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+ntudakvh55dpndc.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+nxbpsq.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-27,2026-12-09,,delivery hosts
+odsj13.cc,domain,unclassified,no,Destination recorded in network traffic,2026-06-28,2026-06-28,,delivery hosts
+ohfxra.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-16,2026-11-16,,delivery hosts
+oj0p0prcubv3fd2.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+okkuhn.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-12,2026-11-12,,delivery hosts
+orejpm.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-20,2026-12-22,,delivery hosts
+p0ovide-designi.net,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+p55abnw2pnsz0bo.icu,domain,reported_indicator,no,Report URI indicator for the Optimizely incident,,,,delivery hosts
+panel.fvbonk.buzz,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/4ca7d3b0-1354-4cfc-bfaa-392d1c73e4f9,delivery hosts
+panelsdfsdfsdfsdf.com,domain,exploit_delivery,yes,exploit and payload host,2026-11-28,2026-12-10,,delivery hosts
+pdcore01.com,domain,unclassified,no,Destination recorded in network traffic,2026-12-11,2026-12-29,,delivery hosts
+pekapi.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-25,2026-12-05,,delivery hosts
+pgfiir.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-24,2026-11-24,,delivery hosts
+phpw7pwknfpfvg37mrage53gnk.oss-cn-hongkong.aliyuncs.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+pnce23vj4g.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-10-14,2026-10-14,,delivery hosts
+po5ntxjjrapidp.org,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+pony47couchmso.org,domain,c2,yes,P7 stealer C2 upload server (bee).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+px.ads-viewer.plus,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+pzido.icu,domain,unclassified,no,Destination recorded in network traffic,2026-12-14,2026-12-14,,delivery hosts
+q1ls1ho9x7wsxlu.icu,domain,c2,yes,"Fallback C2 server named in boot.js in the Optimizely incident, listed by Report URI. Role reported by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+q86r59p7cv8x.xyz,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+qd.cloudfff.com,domain,exploit_delivery,yes,Kit host reported by Ask Haris,2026-12-17,2026-12-26,https://intel.askharis.com/global/ah-gl-2026-008/,delivery hosts
+qd.scriptcachehub.com,domain,exploit_delivery,yes,"Exploit router that sends iOS versions below 18 to Coruna and iOS 18 to DarkSword, reported by Ohey",2026-12-02,2026-12-29,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+qd.typescripthub.com,domain,exploit_delivery,yes,Kit host reported by iVerify,2026-11-23,2026-12-24,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+qfvdfh.i0s.io,domain,unclassified,no,Destination recorded in network traffic,2026-11-29,2026-11-29,,delivery hosts
+qi7qg4jvih5eyv4.icu,domain,exploit_delivery,yes,Exploit server reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+qn.186-240-201-226.sslip.io,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/d5afdde3-d7ff-406f-a31c-ae6d450cb5e4,delivery hosts
+qpsezg.cc,domain,exploit_delivery,yes,Delivery host reported by Ask Haris,2026-11-04,2026-11-04,,delivery hosts
+qrpmmq.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-03,2026-12-17,,delivery hosts
+qt.fjpan.cn,domain,exploit_delivery,yes,exploit and payload host,2026-07-29,2026-07-29,,delivery hosts
+qu8vostl17tvqmapyq7-vqmapyq7.s3.ap-east-1.amazonaws.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+qwmtj.icu,domain,unclassified,no,Destination recorded in network traffic,2026-12-26,2026-12-27,,delivery hosts
+rapid-approve5s.net,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+rate4base3xxf3.com,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+rbmnyz.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-26,2026-12-12,,delivery hosts
+rdeasaolrqvwigy-1431517582.cos.ap-hongkong.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+rheetlan446qu9p.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+rne8b0wt5znenjp.xyz,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+rqhudanjsf.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-10-13,2026-10-13,,delivery hosts
+rub9ercradleslab.org,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+rwfed7fg8h9b90h.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+rz4afyfzs8.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-10-30,2026-10-30,,delivery hosts
+sa8o30vilxyddm5.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+school.forgeagency.site,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/5d3f3818-b8ad-446f-bdaa-80e2c71da7ff,delivery hosts
+scokaf.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-18,2026-12-27,,delivery hosts
+scriptcachehub.com,domain,operator_panel,no,"Operator panel login page, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+sdhrng.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-26,2026-12-19,,delivery hosts
+sdk.51.la,domain,legitimate_service,no,Legitimate analytics service. Match the specific file hash,2026-06-19,2026-12-29,,delivery hosts
+se99.lol,domain,unclassified,no,Destination recorded in network traffic,2026-12-26,2026-12-26,,delivery hosts
+sefkf.icu,domain,unclassified,no,Destination recorded in network traffic,2026-11-21,2026-12-21,,delivery hosts
+sfcpeo.cc,domain,exploit_delivery,yes,"P7 kit host, earlier build.",,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+sid2s7xr6i2ciukhxnavuaoy9m.oss-ap-southeast-1.aliyuncs.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+silverbullet.icu,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-10-27,2026-12-20,https://scanmalware.com/h/273,delivery hosts
+sisterhigh28d0.com,domain,exploit_delivery,yes,P7 kit host used for deployment.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+slwmr.icu,domain,unclassified,no,Destination recorded in network traffic,2026-12-16,2026-12-16,,delivery hosts
+sofascoree.top,domain,unclassified,no,"Lure site run by the operator, reported by Ohey",,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+solidgatedomain.com,domain,unclassified,no,Destination recorded in network traffic,2026-10-26,2026-12-27,,delivery hosts
+spiceperf9ctpxwx.net,domain,c2,yes,P7 stealer C2 upload server (business-parent).,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+splflu3jk8hpf6u.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+ssc.vever3eds.com,domain,exploit_delivery,yes,exploit and payload host,2026-09-26,2026-11-02,,delivery hosts
+ssdabd.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-12,2026-11-28,,delivery hosts
+st.onlinefc.top,domain,exploit_delivery,yes,Backup delivery host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+static.cdncounter.net,domain,exploit_delivery,yes,Default payload host in an iOS 18 loader,,,,delivery hosts
+stats.sarl,domain,unclassified,no,Destination recorded in network traffic,2026-11-18,2026-12-12,,delivery hosts
+stats.umami.help,domain,unclassified,no,"Visitor analytics on the aezxat lures, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+stylec.cc,domain,exploit_delivery,yes,Delivery host reported by Ask Haris,2026-12-21,2026-12-21,,delivery hosts
+suduncdn.net,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+supachok.thelazycat.dpdns.org,domain,exploit_delivery,yes,exploit and payload host,2026-09-12,2026-09-12,,delivery hosts
+t8d5qcrnupkve1x.icu,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+t.yookme.cc,domain,unclassified,no,Destination recorded in network traffic,2026-09-26,2026-12-28,,delivery hosts
+test.lbcdelivery.com,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/4ebfae14-15b7-471a-91a9-044c7f63c05b,delivery hosts
+tgpldgfbchfjshfbvb.icu,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-12-23,2026-12-29,https://scanmalware.com/h/273,delivery hosts
+tgumrnaevbpcd6o-1431517582.cos.ap-beijing.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+tm3cg6-5kakd6j9rdo.lol,domain,unclassified,no,Indexed contact (see relationships),,,,delivery hosts
+tokw.cc,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+trcweb3.shop,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/9a4d745a-cf20-4291-9e1f-4045bcd8a666,delivery hosts
+trigger.translatevv.com,domain,exploit_delivery,yes,iOS RCE loader host,2026-08-23,2026-12-28,,delivery hosts
+trust-nft.com,domain,unclassified,no,Destination recorded in network traffic,2026-10-22,2026-10-22,,delivery hosts
+trxusdtvip.com,domain,exploit_delivery,yes,Kit host reported by iVerify,2026-09-15,2026-12-29,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+trxusdtvip.vip,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+ttfs.wtyubz.top,domain,unclassified,no,Destination recorded in network traffic,2026-12-19,2026-12-26,,delivery hosts
+tudou001.usdtio.cc,domain,unclassified,no,Destination recorded in network traffic,2026-09-06,2026-10-24,,delivery hosts
+ukabnp.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-27,2026-12-07,,delivery hosts
+usdtsacas.my,domain,exploit_delivery,yes,Kit host reported by iVerify,2026-09-02,2026-12-02,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+usyjbmzvbldtgxq.icu,domain,exploit_delivery,yes,DarkSword frame host reported by Ohey,,,https://ohey.ca/research/globalso-zmli-ios-exploit-breach/,delivery hosts
+uvsolf.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-01,2026-11-21,,delivery hosts
+v2z8je.u8entertainment.com,domain,unclassified,no,Destination recorded in network traffic,2026-11-08,2026-11-08,,delivery hosts
+v3.io92jujjs33.com,domain,exploit_delivery,yes,exploit frame host,,,,delivery hosts
+v3.jiathis.com,domain,unclassified,no,"Uncertain: formerly a widely used sharing script, listed as a delivery host by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+v3yfpkw6tgqdera-1431517582.cos.ap-shanghai.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+vdyuco.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-15,2026-12-13,,delivery hosts
+vgfys478xr.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-10-16,2026-10-16,,delivery hosts
+vouulw.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-28,2026-12-22,,delivery hosts
+vqbyar.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-19,2026-12-23,,delivery hosts
+vrgrt4t33.com,domain,c2,yes,Exploit telemetry host reported by Zimperium,2026-09-26,2026-11-10,https://zimperium.com/blog/inside-coruna-and-darksword-chains-from-web-lures-to-ios-exploitation,delivery hosts
+vwerbqjbwevt.s3.eu-central-1.amazonaws.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+web1.kcc009.cn,domain,c2,yes,"Data-collection server for stolen data or agent reports, reported by ScanMalware",,,https://scanmalware.com/h/273,delivery hosts
+web3.blockchainrpc.click,domain,exploit_delivery,yes,Lure and exploit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+webshell.lol,domain,exploit_delivery,yes,"Injected script host (get.js) in the Optimizely incident, listed by Report URI. Role reported by iVerify",,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+weifile.rest,domain,exploit_delivery,yes,Kit host reported by iVerify,2026-10-31,2026-12-29,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+whatsappst.com,domain,exploit_delivery,yes,exploit and payload host serving nb_daemon.dylib,2026-12-13,2026-12-13,,delivery hosts
+whcltjkyl.com,domain,exploit_delivery,yes,Delivery host reported by VirusTotal,,,,delivery hosts
+wpsw666a.com,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/59bea455-fc79-43c6-8be9-0336c7541778,delivery hosts
+wviefz.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-28,2026-11-28,,delivery hosts
+www.8itk5k-3n302ot5eo.store,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-09-30,2026-10-20,https://scanmalware.com/h/273,delivery hosts
+www.aabtc.com,domain,operator_panel,no,"Control panel of the kit, recorded by ScanMalware",,,https://scanmalware.com/result/3b38bef4-af95-47a9-9c5f-66041d3a1fd7,delivery hosts
+www.alipapa.my,domain,unclassified,no,Destination recorded in network traffic,2026-12-21,2026-12-21,,delivery hosts
+www.cdnjsver.com,domain,unclassified,no,Indexed contact (see relationships),2026-09-24,2026-12-29,,delivery hosts
+www.d1k8v3n6t2q.com,domain,unclassified,no,Destination recorded in network traffic,2026-11-01,2026-11-29,,delivery hosts
+www.d1p7q4v8m2.com,domain,unclassified,no,Destination recorded in network traffic,2026-12-22,2026-12-23,,delivery hosts
+www.d1q6v9m2k4.com,domain,unclassified,no,Destination recorded in network traffic,2026-12-01,2026-12-08,,delivery hosts
+www.dragoonxx.top,domain,exploit_delivery,yes,Reported LightSaber delivery host,,,,delivery hosts
+www.edgecdnstatic.com,domain,intermediate,no,Secondary 51LA destination,2026-06-14,2026-12-29,,delivery hosts
+www.ei15i2vyh4nee7apx78n.cfd,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+www.googlefonts.cc,domain,unclassified,no,Destination recorded in network traffic,2026-12-18,2026-12-29,,delivery hosts
+www.lpcn1eglufmleb25.app,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-11-24,2026-12-23,https://scanmalware.com/h/273,delivery hosts
+www.lysefd.com,domain,unclassified,no,Destination recorded in network traffic,2026-12-02,2026-12-10,,delivery hosts
+www.mobilecare.me,domain,unclassified,no,Destination recorded in network traffic,2026-09-21,2026-11-13,,delivery hosts
+www.oek6tp0y.com,domain,unclassified,no,Destination recorded in network traffic,2026-10-28,2026-10-28,,delivery hosts
+www.saei5r8mgtutcchd.com,domain,exploit_delivery,yes,Kit host reported by ScanMalware,2026-10-07,2026-10-10,https://scanmalware.com/h/273,delivery hosts
+www.tencent-office.com,domain,exploit_delivery,yes,exploit and payload host serving nb_daemon.dylib,2026-12-01,2026-12-01,,delivery hosts
+www.v6m7q2k9p4.com,domain,unclassified,no,Destination recorded in network traffic,2026-11-30,2026-12-20,,delivery hosts
+www.way-go.top,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+xfuaxlw4-afs.icu,domain,exploit_delivery,yes,Kit host reported by iVerify,,,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites,delivery hosts
+xinyea.cc,domain,unclassified,no,Destination recorded in network traffic,2026-08-28,2026-08-28,,delivery hosts
+xxxxxx.cc,domain,exploit_delivery,yes,Delivery host reported by Ask Haris,,,,delivery hosts
+ybolst.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-15,2026-12-06,,delivery hosts
+yc.d-j.cc,domain,unclassified,no,Destination recorded in network traffic,2026-08-16,2026-10-08,,delivery hosts
+ydouu.icu,domain,unclassified,no,Destination recorded in network traffic,2026-12-09,2026-12-09,,delivery hosts
+yhydfdcd.com,domain,unclassified,no,Destination recorded in network traffic,2026-12-01,2026-12-01,,delivery hosts
+ypnfeo.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-20,2026-12-25,,delivery hosts
+yzn4jttv1k4-7ybvpmu1.icu,domain,exploit_delivery,yes,Kit host reported by ScanMalware,,,https://scanmalware.com/h/273,delivery hosts
+z3wsr744tj.pifilubihu.shop,domain,unclassified,no,Destination recorded in network traffic,2026-11-09,2026-11-09,,delivery hosts
+zagpz.icu,domain,unclassified,no,Destination recorded in network traffic,2026-12-14,2026-12-19,,delivery hosts
+zdjz.pages.dev,domain,exploit_delivery,yes,exploit and payload host,2026-09-09,2026-12-02,,delivery hosts
+zetpuc.cc,domain,unclassified,no,Destination recorded in network traffic,2026-10-29,2026-11-19,,delivery hosts
+zfj.uirwp.com,domain,intermediate,no,intermediate iframe host,,,,delivery hosts
+zfsemri49wwg7by-1420397253.cos.ap-chengdu.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+zmpji4ztkk2sjt8-1420397253.cos.ap-shanghai.myqcloud.com,domain,c2,yes,P7 C2 server-list image bucket; block the exact name only.,,,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos,delivery hosts
+zolyh.icu,domain,unclassified,no,Destination recorded in network traffic,2026-11-21,2026-12-23,,delivery hosts
+zrluer.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-19,2026-11-23,,delivery hosts
+zuxhmr.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-25,2026-11-25,,delivery hosts
+zyzqnd.cc,domain,unclassified,no,Destination recorded in network traffic,2026-11-22,2026-11-22,,delivery hosts
+https://healthc2.translatevv.com/stats,url,c2,yes,Telemetry and task acknowledgments. Reconstructed from the configured TLS host and paths in the September sample.,,,,command and control
+https://healthc2.translatevv.com/task/ack,url,c2,yes,Telemetry and task acknowledgments. Reconstructed from the configured TLS host and paths in the September sample.,,,,command and control
+https://healthc2.translatevv.com/capture/manifest,url,c2,yes,Data-collection destination configured in the same sample.,,,,command and control
+ai2.0neclaw.com,domain,c2,yes,Collection destinations present in configuration. Successful transfer requires separate evidence.,,,https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html,command and control
+hallo.jiaoyang677.sbs,domain,c2,yes,Collection destinations present in configuration. Successful transfer requires separate evidence.,,,https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html,command and control
+www.cdnjsver.com,domain,unclassified,no,Infrastructure reported in the 51LA incident. Individual IP roles remain uncertain.,2026-09-24,2026-12-29,https://x.com/Malwarehunterr/status/2136216983649780106,command and control
+166.117.1.203,ipv4,unclassified,no,Infrastructure reported in the 51LA incident. Individual IP roles remain uncertain. Port 8888.,,,https://x.com/Malwarehunterr/status/2136216983649780106,command and control
+76.223.29.222,ipv4,unclassified,no,Infrastructure reported in the 51LA incident. Individual IP roles remain uncertain.,,,https://x.com/Malwarehunterr/status/2136216983649780106,command and control
+admin.dragoonxx.top,domain,operator_panel,no,Reported LightSaber operator panel. The endpoint used for device communications remains unverified.,,,https://x.com/Malwarehunterr/status/2137254663418466745,command and control
+https://94-26-0-117.sslip.io/api/ds/log,url,unclassified,no,Endpoint listed by Anurag. It answered a direct request with HTTP 200 on 29 December. Receipt of data from devices remains unverified.,,,https://x.com/Malwarehunterr/status/2137833902819656031 https://scanmalware.com/result/193cdd8e-cc27-4cdc-9b3a-e3cadbf97ad1,command and control
+186.244.241.174,ipv4,operator_panel,no,"WhatsApp pairing service named Coruna-Pro-V2 and Ajenti control panel, observed in September 2026.",,,https://www.d3lab.net/an-italian-phishing-campaign-delivering-an-ios-exploit-chain/,command and control

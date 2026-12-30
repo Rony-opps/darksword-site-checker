@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "darksword-site-checker"
+description = "Check websites for signs of the DarkSword and Coruna iPhone attacks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dynamic = ["version"]
+
+[project.scripts]
+darksword-site-checker = "darksword_site_checker.cli:main"
+
+[tool.setuptools]
+packages = ["darksword_site_checker", "darksword_site_checker.data"]
+
+[tool.setuptools.package-data]
+"darksword_site_checker.data" = ["*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "darksword_site_checker.__version__" }
